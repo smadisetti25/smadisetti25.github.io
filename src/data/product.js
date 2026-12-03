@@ -17,7 +17,7 @@ export const product = {
     alt: 'Pixel-Art-Szene bei Nacht: Die schwarze Katze Willow mit lila Zauberhut sitzt auf einem Holzzaun, neben ihr Zauberbücher und ein Trank, im Hintergrund ein See, ein Wasserfall und ein Schloss unter der Mondsichel.',
   },
   features: [
-    { title: 'Offene Welt', text: 'Wälder, Wiesen, Höhlen und schwebende Inseln – frei erkundbar, ganz in deinem Tempo.' },
+    { title: 'Open World', text: 'Wälder, Wiesen, Höhlen und schwebende Inseln – frei erkundbar, ganz in deinem Tempo.' },
     { title: 'Zaubersprüche sammeln', text: 'Willows Hut lernt mit jedem Abenteuer neue Zauber, die neue Wege öffnen.' },
     { title: 'Garten und Handwerk', text: 'Pflanze magische Kräuter, braue Tränke und sammle Kristalle für dein Zuhause.' },
     { title: 'Für alle Altersgruppen', text: 'Kein Zeitdruck, keine Gewalt – ein Spiel zum Entspannen für Groß und Klein.' },

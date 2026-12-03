@@ -52,20 +52,31 @@ export default function GameplayVideo() {
           Dein Browser kann dieses Video nicht abspielen.
         </video>
         <figcaption>
-          <span>Willow beim Angeln am Strand · 15 Sekunden</span>
+          <span>Willow’s große Angelmission</span>
           <button type="button" className="btn btn-secondary btn-small" onClick={fullscreen}>
             Im Vollbild ansehen
           </button>
         </figcaption>
         <details className="video-desc">
           <summary>Videobeschreibung (Textalternative)</summary>
-          <p id="trailer-desc">
-            Pixel-Art-Gameplay an einem sonnigen Strand: Willow, die schwarze Katze mit lila Zauberhut,
-            sitzt auf einem Holzsteg und angelt im türkisblauen Meer. Im Hintergrund liegen Inseln mit
-            Wasserfällen, am Strand krabbelt ein Krebs zwischen Muscheln und Blumen. Willow fängt einen
-            Fisch, der in der Inventarleiste unten gezählt wird. Das Video enthält keine Sprache, nur
-            Hintergrundmusik und Spielgeräusche.
-          </p>
+          <div id="trailer-desc">
+            <p>
+              Das 15 Sekunden lange Video zeigt eine Gameplay-Szene des 2D-Pixel-Art-Spiels „Willow’s Pawsome
+              Adventure“. Willow, eine schwarze Katze mit grünen Augen und einem lila Zauberhut, sitzt auf einem
+              Holzsteg und angelt im türkisblauen Meer. Am sonnigen Strand befinden sich Palmen, bunte Blumen,
+              Muscheln und ein kleiner Krebs. Im Hintergrund sind tropische Inseln und Wasserfälle zu sehen.
+            </p>
+            <p>
+              Nach einigen Sekunden zieht Willow ihre Angel hoch und fängt einen blauen Fisch. Die Anzahl der
+              Fische in der Inventarleiste erhöht sich von fünf auf sechs. Anschließend erscheinen rosafarbene
+              Herzen über Willow. Oben links werden drei Lebensherzen und eine Magieleiste angezeigt. Am unteren
+              Bildschirmrand befindet sich das Inventar mit acht Gegenständen.
+            </p>
+            <p>
+              Laut vorhandener Tonbeschreibung enthält das Video Hintergrundmusik und Spielgeräusche, jedoch
+              keine gesprochene Sprache.
+            </p>
+          </div>
         </details>
       </figure>
     </section>

@@ -150,4 +150,4 @@ code { background: #efe2c6; padding: .1rem .4rem; font-size: 1.05rem; }
 .btn-small { font-size: 1rem; padding: .45rem .9rem; box-shadow: 3px 3px 0 var(--wood-dark); }
 .video-desc { margin-top: .75rem; }
 .video-desc summary { cursor: pointer; font-weight: 700; color: var(--purple); }
-.video-desc p { margin: .5rem 0 0; }
+.video-desc p { margin: .5rem 0 0; max-width: 70ch; }
