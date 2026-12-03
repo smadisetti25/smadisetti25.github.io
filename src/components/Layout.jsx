@@ -2,6 +2,7 @@ import { NavLink, Outlet, Link, useLocation } from 'react-router-dom'
 import { useEffect, useRef } from 'react'
 import { useCart } from '../cart/CartContext.jsx'
 import logo from '../assets/img/logo-willow.webp'
+import MusicControl from './MusicControl.jsx'
 
 export default function Layout() {
   const { count } = useCart()
@@ -38,6 +39,7 @@ export default function Layout() {
             </li>
           </ul>
         </nav>
+        <MusicControl />
       </header>
 
       <main id="main" ref={mainRef} tabIndex="-1">
