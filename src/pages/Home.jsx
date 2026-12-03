@@ -2,6 +2,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import usePageTitle from './usePageTitle.js'
 import { product, formatPrice } from '../data/product.js'
 import { useCart } from '../cart/CartContext.jsx'
+import GameplayVideo from '../components/GameplayVideo.jsx'
 
 export default function Home() {
   usePageTitle('Startseite')
@@ -39,6 +40,8 @@ export default function Home() {
         </div>
         <div className="ground" aria-hidden="true" />
       </section>
+
+      <GameplayVideo />
 
       <section className="container section" aria-labelledby="features-title">
         <h2 id="features-title" className="pixel-font">Was dich erwartet</h2>

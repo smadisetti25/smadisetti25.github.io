@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import musicUrl from '../assets/audio/hintergrundmusik.mp3'
+import { VIDEO_AUDIO_EVENT } from './GameplayVideo.jsx'
 
 // Hintergrundmusik als nahtlose Endlosschleife (Web Audio API -> keine Lücke beim Loop).
 // Browser erlauben Ton erst nach einer Nutzer-Interaktion; die Musik startet daher
@@ -23,14 +24,27 @@ export default function MusicControl() {
   const ctxRef = useRef(null)
   const gainRef = useRef(null)
   const bufferRef = useRef(null)
+  const [ducked, setDucked] = useState(false) // true, solange das Gameplay-Video hörbar läuft
+  const duckedRef = useRef(false)
 
   // Einstellungen merken
   useEffect(() => {
     try { localStorage.setItem(KEY, JSON.stringify({ volume, muted })) } catch { /* ignorieren */ }
     if (gainRef.current && ctxRef.current) {
-      gainRef.current.gain.setTargetAtTime(muted ? 0 : volume, ctxRef.current.currentTime, 0.05)
+      const target = muted || ducked ? 0 : volume
+      gainRef.current.gain.setTargetAtTime(target, ctxRef.current.currentTime, ducked ? 0.15 : 0.4)
     }
-  }, [volume, muted])
+  }, [volume, muted, ducked])
+
+  // Video läuft mit Ton -> Hintergrundmusik ausblenden, danach wieder einblenden
+  useEffect(() => {
+    const onVideo = (e) => {
+      duckedRef.current = e.detail.active
+      setDucked(e.detail.active)
+    }
+    window.addEventListener(VIDEO_AUDIO_EVENT, onVideo)
+    return () => window.removeEventListener(VIDEO_AUDIO_EVENT, onVideo)
+  }, [])
 
   // Musik vorab laden
   useEffect(() => {
@@ -60,7 +74,7 @@ export default function MusicControl() {
       source.start()
       gainRef.current = gain
       const s = loadSettings()
-      gain.gain.setTargetAtTime(s.muted ? 0 : s.volume, ctx.currentTime, 0.5) // sanft einblenden
+      gain.gain.setTargetAtTime(s.muted || duckedRef.current ? 0 : s.volume, ctx.currentTime, 0.5) // sanft einblenden
       setPlaying(true)
     } catch {
       ctxRef.current = null
@@ -84,7 +98,7 @@ export default function MusicControl() {
   const silent = muted || volume === 0
 
   return (
-    <div className="music" role="group" aria-label="Hintergrundmusik">
+    <div className="music" role="group" aria-label="Hintergrundmusik" data-ducked={ducked || undefined}>
       <button
         type="button"
         className="music-btn"
@@ -108,7 +122,7 @@ export default function MusicControl() {
           start()
         }}
       />
-      <span className="music-value" aria-hidden="true">{muted ? 'Aus' : `${percent} %`}</span>
+      <span className="music-value" aria-hidden="true">{muted ? 'Aus' : ducked ? 'Pause' : `${percent} %`}</span>
       {!playing && !muted && <span className="sr-only">Die Musik startet nach dem ersten Klick.</span>}
     </div>
   )
