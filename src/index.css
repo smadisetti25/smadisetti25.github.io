@@ -151,3 +151,28 @@ code { background: #efe2c6; padding: .1rem .4rem; font-size: 1.05rem; }
 .video-desc { margin-top: .75rem; }
 .video-desc summary { cursor: pointer; font-weight: 700; color: var(--purple); }
 .video-desc p { margin: .5rem 0 0; max-width: 70ch; }
+
+/* Kontaktseite */
+.contact .lead { max-width: 65ch; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 1.5rem; align-items: start; margin-top: 1.5rem; }
+.contact address { font-style: normal; line-height: 1.7; margin-bottom: 1rem; }
+.contact .hint { color: var(--text-soft); margin: 0; }
+.req { font-weight: 400; color: var(--text-soft); }
+.contact select, .contact textarea { font: inherit; padding: .6rem .75rem; border: 3px solid var(--wood); background: #fff; color: var(--text); width: 100%; }
+.contact input[type="text"], .contact input[type="email"] { max-width: none; }
+.contact textarea { resize: vertical; min-height: 9rem; }
+[aria-invalid="true"] { border-color: var(--error) !important; }
+.field-error { color: var(--error); font-weight: 700; margin: .35rem 0 0; }
+.field-error::before { content: "⚠ " / ""; }
+.privacy-note { font-size: .95rem; color: var(--text-soft); margin: 1.25rem 0; }
+.honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.thanks h3 { font-family: var(--font-pixel); font-size: 1.4rem; outline: none; }
+.faq { margin-top: 3rem; }
+.faq-item { padding: 0; margin-bottom: .75rem; }
+.faq-item summary { cursor: pointer; padding: 1rem 1.5rem; font-weight: 700; font-size: 1.05rem; }
+.faq-item p { margin: 0; padding: 0 1.5rem 1.25rem; }
+.fine-print { margin-top: 2rem; font-size: .9rem; color: var(--text-soft); }
+@media (max-width: 48rem) { .contact-grid { grid-template-columns: 1fr; } }
+.contact textarea, .contact select { max-width: none; }
+.facts dt { white-space: nowrap; }
+.contact .facts dd { overflow-wrap: anywhere; }

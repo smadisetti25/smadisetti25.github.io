@@ -4,6 +4,7 @@ import Page from './pages/Page.jsx'
 import Home from './pages/Home.jsx'
 import Shop from './pages/Shop.jsx'
 import Cart from './pages/Cart.jsx'
+import Contact from './pages/Contact.jsx'
 
 // Platzhalter – diese Seiten bauen wir in den nächsten Schritten
 const pages = [
@@ -11,7 +12,6 @@ const pages = [
   { path: '/lizenz', title: 'Lizenz' },
   { path: '/datenschutz', title: 'Datenschutzerklärung' },
   { path: '/impressum', title: 'Impressum' },
-  { path: '/kontakt', title: 'Kontakt' },
   { path: '/barrierefreiheit', title: 'Barrierefreiheitserklärung' },
   { path: '/medien-lizenzen', title: 'Medien und Lizenzen' },
 ]
@@ -23,6 +23,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/shop" element={<Shop />} />
         <Route path="/warenkorb" element={<Cart />} />
+        <Route path="/kontakt" element={<Contact />} />
         {pages.map((p) => (
           <Route key={p.path} path={p.path} element={<Page title={p.title} />} />
         ))}
