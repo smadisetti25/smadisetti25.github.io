@@ -176,3 +176,37 @@ code { background: #efe2c6; padding: .1rem .4rem; font-size: 1.05rem; }
 .contact textarea, .contact select { max-width: none; }
 .facts dt { white-space: nowrap; }
 .contact .facts dd { overflow-wrap: anywhere; }
+
+/* Impressum und Rechtsseiten */
+.legal .lead { max-width: 70ch; }
+.legal .card { margin-bottom: 1.5rem; }
+.legal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+.legal address { font-style: normal; line-height: 1.7; margin-bottom: 1rem; }
+.legal-table th { width: 30%; min-width: 9rem; vertical-align: top; }
+.legal .card p { max-width: 75ch; }
+@media (max-width: 36rem) {
+  .legal-table tr { display: grid; }
+  .legal-table th { width: auto; border-bottom: 0; padding-bottom: 0; }
+}
+/* Zahlen/Sonderzeichen in Pixel-Überschriften gut lesbar halten */
+.plain-num, .music-value { font-family: var(--font-body); font-weight: 700; }
+
+/* Impressum: ein durchgehendes Dokument, gut lesbare Zwischenüberschriften */
+.legal-doc { max-width: 52rem; margin-top: 1.5rem; padding: 2rem 2.25rem; }
+.legal-section + .legal-section { border-top: 2px dashed #d8c3a0; margin-top: 1.75rem; padding-top: 1.75rem; }
+.legal-section h2 { font-family: var(--font-body); font-weight: 700; font-size: 1.35rem; letter-spacing: 0; margin: 0 0 .75rem; color: var(--wood-dark); }
+.legal-doc .facts { max-width: 36rem; }
+.legal-doc .facts div { justify-content: flex-start; }
+.legal-doc .facts dt { min-width: 11rem; }
+.legal-doc .facts dd { text-align: left; }
+.legal .lead, .legal .fine-print { max-width: 52rem; }
+@media (max-width: 36rem) {
+  .legal-doc { padding: 1.25rem; }
+  .legal-doc .facts div { flex-direction: column; gap: .1rem; }
+}
+.legal-doc .facts { max-width: none; }
+.legal-doc .facts dt { flex: 0 0 30%; min-width: 0; padding-left: .5rem; }
+.legal-doc .facts dd { padding-right: .5rem; }
+.legal-doc .table tr:last-child th, .legal-doc .table tr:last-child td,
+.legal-doc .facts div:last-child { border-bottom: 0; }
+@media (max-width: 36rem) { .legal-doc .facts dt { padding-left: 0; } }
