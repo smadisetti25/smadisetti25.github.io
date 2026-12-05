@@ -252,3 +252,26 @@ code { background: #efe2c6; padding: .1rem .4rem; font-size: 1.05rem; }
 .brand-facts dd { text-align: left; }
 @media (max-width: 52rem) { .brand-card { grid-template-columns: 1fr; padding: 1.25rem; } }
 .brand-facts div:last-child { border-bottom: 0; }
+
+/* Über uns: Intro, Markenbilder, Recherche */
+.about-intro { max-width: 60rem; padding: 1.75rem 2rem; }
+.about-intro .about-h2:first-child { margin-top: 0; }
+.about-intro p, .about-lead, .research p { max-width: 70ch; }
+.brand-card { margin-bottom: 1.5rem; }
+.brand-visual { width: min(100%, 22rem); aspect-ratio: 1; border: 4px solid var(--wood-dark); box-shadow: 6px 6px 0 rgba(58, 36, 18, .35); }
+.word-visual { display: grid; place-items: center; background: var(--parchment); padding: 1.5rem; text-align: center; }
+.word-visual span { font-family: var(--font-pixel); font-size: clamp(1.6rem, 5vw, 2.2rem); line-height: 1.15; color: var(--wood-dark); }
+.image-visual { background: #15032a; display: grid; place-items: center; }
+.image-visual img { width: 80%; height: auto; }
+.research { margin-top: 1rem; padding: 1.75rem 2rem; }
+.research-table thead th { text-align: left; border-bottom: 3px solid var(--wood); }
+.research-table tbody th { width: 30%; vertical-align: top; }
+.research-table td { vertical-align: top; }
+@media (max-width: 40rem) {
+  .research-table thead { display: none; }
+  .research-table tr { display: grid; }
+  .research-table tbody th { width: auto; border-bottom: 0; padding-bottom: 0; }
+  .about-intro, .research { padding: 1.25rem; }
+}
+.about-intro { max-width: none; }
+.research .about-h2 { margin-top: 0; }
