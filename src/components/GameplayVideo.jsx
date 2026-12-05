@@ -1,5 +1,6 @@
-import { useRef } from 'react'
+import { useRef, useState } from 'react'
 import videoUrl from '../assets/video/gameplay-trailer.mp4'
+import videoAdUrl from '../assets/video/gameplay-trailer-audiodeskription.mp4'
 import posterUrl from '../assets/video/gameplay-trailer-poster.webp'
 
 // Meldet der Hintergrundmusik, ob das Video gerade hörbar läuft.
@@ -10,6 +11,7 @@ const announce = (active) =>
 
 export default function GameplayVideo() {
   const ref = useRef(null)
+  const [ad, setAd] = useState(false) // Version mit Audiodeskription (WCAG 1.2.5)
 
   const sync = () => {
     const v = ref.current
@@ -35,7 +37,7 @@ export default function GameplayVideo() {
       <figure className="card video-card">
         <video
           ref={ref}
-          src={videoUrl}
+          src={ad ? videoAdUrl : videoUrl}
           poster={posterUrl}
           controls
           playsInline
@@ -53,10 +55,25 @@ export default function GameplayVideo() {
         </video>
         <figcaption>
           <span>Willow’s große Angelmission</span>
-          <button type="button" className="btn btn-secondary btn-small" onClick={fullscreen}>
-            Im Vollbild ansehen
-          </button>
+          <div className="video-buttons">
+            <button
+              type="button"
+              className="btn btn-secondary btn-small"
+              aria-pressed={ad}
+              onClick={() => { announce(false); setAd((a) => !a) }}
+            >
+              {ad ? 'Audiodeskription: an' : 'Audiodeskription: aus'}
+            </button>
+            <button type="button" className="btn btn-secondary btn-small" onClick={fullscreen}>
+              Im Vollbild ansehen
+            </button>
+          </div>
         </figcaption>
+        <p className="video-ad-note" role="status">
+          {ad
+            ? 'Du siehst jetzt die Version mit Audiodeskription (46 Sekunden): Eine Stimme beschreibt, was im Bild passiert.'
+            : ''}
+        </p>
         <details className="video-desc">
           <summary>Videobeschreibung (Textalternative)</summary>
           <div id="trailer-desc">
