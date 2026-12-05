@@ -4,8 +4,8 @@ import waldabenteuer from '../assets/img/gameplay-waldabenteuer.webp'
 import blumenwiese from '../assets/img/gameplay-blumenwiese.webp'
 
 export const product = {
-  id: 'willows-pawsome-adventure',
-  title: "Willow's Pawsome Adventure",
+  id: 'willows-wondrous-adventure',
+  title: "Willow's Wondrous Adventure",
   tagline: 'Ein gemütliches 2D-Open-World-Abenteuer mit einer kleinen Katze und einem großen Zauberhut.',
   price: 29.9,
   vatRate: 0.2,

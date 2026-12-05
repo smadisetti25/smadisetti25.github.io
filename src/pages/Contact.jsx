@@ -83,7 +83,7 @@ export default function Contact() {
     <section className="container section contact">
       <h1 className="pixel-font">Kontakt</h1>
       <p className="lead">
-        Du hast eine Frage zu <em>Willow's Pawsome Adventure</em>, Probleme mit deinem Key oder willst uns
+        Du hast eine Frage zu <em>Willow's Wondrous Adventure</em>, Probleme mit deinem Key oder willst uns
         einfach Hallo sagen? Schreib uns! Wir sind ein kleines Studio (genau genommen eine Person und eine
         Katze als Inspiration) und lesen jede Nachricht selbst.
       </p>

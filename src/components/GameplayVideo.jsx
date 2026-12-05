@@ -61,7 +61,7 @@ export default function GameplayVideo() {
           <summary>Videobeschreibung (Textalternative)</summary>
           <div id="trailer-desc">
             <p>
-              Das 15 Sekunden lange Video zeigt eine Gameplay-Szene des 2D-Pixel-Art-Spiels „Willow’s Pawsome
+              Das 15 Sekunden lange Video zeigt eine Gameplay-Szene des 2D-Pixel-Art-Spiels „Willow’s Wondrous
               Adventure“. Willow, eine schwarze Katze mit grünen Augen und einem lila Zauberhut, sitzt auf einem
               Holzsteg und angelt im türkisblauen Meer. Am sonnigen Strand befinden sich Palmen, bunte Blumen,
               Muscheln und ein kleiner Krebs. Im Hintergrund sind tropische Inseln und Wasserfälle zu sehen.

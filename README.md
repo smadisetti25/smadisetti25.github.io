@@ -1,4 +1,4 @@
-# Willow's Pawsome Adventure – Webshop (MadisettiStudio)
+# Willow's Wondrous Adventure – Webshop (MadisettiStudio)
 
 Fiktiver Webshop für das Praxisbeispiel (TU Wien).
 
