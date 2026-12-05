@@ -34,7 +34,7 @@ export default function Shop() {
             {added && <>Zum Warenkorb hinzugefügt. <Link to="/warenkorb">Zum Warenkorb</Link></>}
           </p>
           <p className="meta">
-            Mit dem Kauf erwirbst du eine Nutzungslizenz gemäß unseren <Link to="/lizenz">Lizenzbedingungen</Link>.
+            Mit dem Kauf erwirbst du eine Nutzungslizenz gemäß meinen <Link to="/lizenz">Lizenzbedingungen</Link>.
           </p>
         </div>
       </article>

@@ -23,7 +23,7 @@ const research = [
     result: (
       <>
         Treffer: Die EU-Marke <strong>„PAWSOME“ von Spin Master Ltd.</strong> ist ausdrücklich für herunterladbare
-        Computerspiel-Software (Klasse 9) eingetragen. Gleiches Wort, gleiche Ware, also echte Verwechslungsgefahr.
+        Computerspiel-Software (Klasse 9) eingetragen. Gleiches Wort, gleiche Ware, also Verwechslungsgefahr.
         <strong> Deshalb habe ich den Titel geändert.</strong>
       </>
     ),
@@ -58,7 +58,7 @@ const research = [
   },
   {
     what: 'Formwahl und Positionswahl',
-    result: 'Mein Logo ist quadratisch und steht wie bei den meisten Websites oben links. Ich übernehme keine Form oder Platzierung, die für eine andere Marke typisch ist, z. B. keine Logo-Rahmen oder Menüs aus Stardew Valley oder Terraria. Mein Stil ist von diesen Spielen nur inspiriert.',
+    result: 'Mein Logo ist quadratisch und steht wie bei den meisten Websites oben links. Ich übernehme keine Form oder Platzierung, die für eine andere Marke typisch ist.',
   },
 ]
 

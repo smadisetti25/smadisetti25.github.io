@@ -21,7 +21,7 @@ export default function Impressum() {
     <section className="container section legal">
       <h1 className="pixel-font">Impressum</h1>
       <p className="lead">
-        Hier findest du alle Angaben, die wir als österreichisches Unternehmen auf unserer Website machen müssen
+        Hier findest du alle Angaben, die ich als österreichisches Unternehmen auf meiner Website machen muss
         (nach § 5 E-Commerce-Gesetz, § 63 Gewerbeordnung und § 25 Mediengesetz).
       </p>
 
@@ -44,7 +44,7 @@ export default function Impressum() {
             <div><dt>Telefon</dt><dd><a href="tel:+4312345678">+43 1 234 56 78</a></dd></div>
           </dl>
           <p>
-            Mehr Möglichkeiten, uns zu erreichen, findest du auf unserer <Link to="/kontakt">Kontaktseite</Link>.
+            Mehr Möglichkeiten, mich zu erreichen, findest du auf meiner <Link to="/kontakt">Kontaktseite</Link>.
           </p>
         </section>
 
@@ -68,7 +68,7 @@ export default function Impressum() {
           <div><dt>Sitz</dt><dd>Wien</dd></div>
         </dl>
         <p>
-          Diese Website stellt unser Studio und unser Spiel vor und dient dem Verkauf. Sie enthält keine darüber
+          Diese Website stellt mein Studio und mein Spiel vor und dient dem Verkauf. Sie enthält keine darüber
           hinausgehenden redaktionellen Inhalte.
         </p>
       </section>
@@ -76,9 +76,9 @@ export default function Impressum() {
       <section className="legal-section" aria-labelledby="links-title">
         <h2 id="links-title">Haftung für Links</h2>
         <p>
-          Auf unserer Website verlinken wir auch auf andere Seiten, zum Beispiel auf das RIS. Für deren Inhalte sind
-          ausschließlich die jeweiligen Betreiber verantwortlich. Als wir die Links gesetzt haben, waren dort keine
-          rechtswidrigen Inhalte erkennbar. Falls dir ein Link auffällt, der nicht mehr passt, sag uns bitte Bescheid.
+          Auf meiner Website verlinke ich auch auf andere Seiten, zum Beispiel auf das RIS. Für deren Inhalte sind
+          ausschließlich die jeweiligen Betreiber verantwortlich. Als ich die Links gesetzt habe, waren dort keine
+          rechtswidrigen Inhalte erkennbar. Falls dir ein Link auffällt, der nicht mehr passt, sag mir bitte Bescheid.
         </p>
       </section>
 
@@ -86,7 +86,7 @@ export default function Impressum() {
         <h2 id="copy-title">Urheberrecht</h2>
         <p>
           Die Inhalte dieser Website (Texte, Bilder, Musik, Video und Logo) sind urheberrechtlich geschützt. Woher die
-          einzelnen Medien stammen und unter welcher Lizenz wir sie verwenden, steht auf der Seite{' '}
+          einzelnen Medien stammen und unter welcher Lizenz ich sie verwende, steht auf der Seite{' '}
           <Link to="/medien-lizenzen">Medien und Lizenzen</Link>.
         </p>
       </section>

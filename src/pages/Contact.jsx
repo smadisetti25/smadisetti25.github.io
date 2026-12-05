@@ -13,11 +13,11 @@ const topics = [
 const faqs = [
   {
     q: 'Wo finde ich meinen Key?',
-    a: <>Nach dem Kauf bekommst du deinen Key per E-Mail. Schau auch im Spam-Ordner nach. Wenn nach einer Stunde noch nichts da ist, melde dich bei uns mit deiner Bestellnummer.</>,
+    a: <>Nach dem Kauf bekommst du deinen Key per E-Mail. Schau auch im Spam-Ordner nach. Wenn nach einer Stunde noch nichts da ist, melde dich bei mir mit deiner Bestellnummer.</>,
   },
   {
     q: 'Mein Key funktioniert nicht, was jetzt?',
-    a: <>Prüf zuerst, ob du ihn vollständig kopiert hast, ohne Leerzeichen am Anfang oder Ende. Wenn es dann immer noch nicht klappt, wähle im Formular „Mein Key funktioniert nicht“ und schick uns die Fehlermeldung mit.</>,
+    a: <>Prüf zuerst, ob du ihn vollständig kopiert hast, ohne Leerzeichen am Anfang oder Ende. Wenn es dann immer noch nicht klappt, wähle im Formular „Mein Key funktioniert nicht“ und schick mir die Fehlermeldung mit.</>,
   },
   {
     q: 'Auf welchen Geräten läuft das Spiel?',
@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: 'Kann ich das Spiel zurückgeben?',
-    a: <>Bei digitalen Spielen ist das etwas komplizierter als bei einem Paket. Was genau gilt, steht in unseren <Link to="/lizenz">Lizenzbedingungen</Link>. Schreib uns im Zweifel einfach, wir finden eine Lösung.</>,
+    a: <>Bei digitalen Spielen ist das etwas komplizierter als bei einem Paket. Was genau gilt, steht in meinen <Link to="/lizenz">Lizenzbedingungen</Link>. Schreib mir im Zweifel einfach, ich finde eine Lösung.</>,
   },
   {
     q: "Ich bin Content Creator. Darf ich Videos vom Spiel machen?",
@@ -40,7 +40,7 @@ function validate(v) {
   if (!v.name.trim()) e.name = 'Bitte gib deinen Namen ein.'
   if (!/^\S+@\S+\.\S+$/.test(v.email.trim())) e.email = 'Bitte gib eine gültige E-Mail-Adresse ein, z. B. name@beispiel.at.'
   if (!v.topic) e.topic = 'Bitte wähle ein Thema aus.'
-  if (v.message.trim().length < 10) e.message = 'Bitte schreib uns eine Nachricht (mindestens 10 Zeichen).'
+  if (v.message.trim().length < 10) e.message = 'Bitte schreib mir eine Nachricht (mindestens 10 Zeichen).'
   return e
 }
 
@@ -83,14 +83,14 @@ export default function Contact() {
     <section className="container section contact">
       <h1 className="pixel-font">Kontakt</h1>
       <p className="lead">
-        Du hast eine Frage zu <em>Willow's Wondrous Adventure</em>, Probleme mit deinem Key oder willst uns
-        einfach Hallo sagen? Schreib uns! Wir sind ein kleines Studio (genau genommen eine Person und eine
-        Katze als Inspiration) und lesen jede Nachricht selbst.
+        Du hast eine Frage zu <em>Willow's Wondrous Adventure</em>, Probleme mit deinem Key oder willst mir
+        einfach Hallo sagen? Schreib mir! Mein Studio ist klein (genau genommen eine Person und eine Katze als
+        Inspiration), und ich lese jede Nachricht selbst.
       </p>
 
       <div className="contact-grid">
         <section className="card" aria-labelledby="reach-title">
-          <h2 id="reach-title">So erreichst du uns</h2>
+          <h2 id="reach-title">So erreichst du mich</h2>
           <address>
             <strong>MadisettiStudio</strong><br />
             Inhaberin: Samantha Madisetti<br />
@@ -102,11 +102,11 @@ export default function Contact() {
             <div><dt>Telefon</dt><dd><a href="tel:+4312345678">+43 1 234 56 78</a></dd></div>
             <div><dt>Erreichbar</dt><dd>Mo–Fr, 10–16 Uhr</dd></div>
           </dl>
-          <p>Wir versuchen, innerhalb von <strong>2 Werktagen</strong> zu antworten.</p>
+          <p>Ich versuche, innerhalb von <strong>2 Werktagen</strong> zu antworten.</p>
         </section>
 
         <section className="card" aria-labelledby="form-title">
-          <h2 id="form-title">Schreib uns eine Nachricht</h2>
+          <h2 id="form-title">Schreib mir eine Nachricht</h2>
 
           {sent ? (
             <div className="thanks" role="status">
@@ -129,7 +129,7 @@ export default function Contact() {
               {errors.name && <p id="name-error" className="field-error">{errors.name}</p>}
 
               <label htmlFor="email">
-                Deine E-Mail-Adresse, damit wir dir antworten können <span className="req">(Pflichtfeld)</span>
+                Deine E-Mail-Adresse, damit ich dir antworten kann <span className="req">(Pflichtfeld)</span>
               </label>
               <input id="email" name="email" type="email" autoComplete="email" required
                 value={values.email} onChange={change} {...err('email')} />
@@ -159,8 +159,8 @@ export default function Contact() {
               </div>
 
               <p className="privacy-note">
-                Wir verwenden deine Angaben nur, um deine Anfrage zu beantworten, und löschen sie, sobald die
-                Sache erledigt ist. Mehr dazu findest du in unserer <Link to="/datenschutz">Datenschutzerklärung</Link>.
+                Ich verwende deine Angaben nur, um deine Anfrage zu beantworten, und lösche sie, sobald die
+                Sache erledigt ist. Mehr dazu findest du in meiner <Link to="/datenschutz">Datenschutzerklärung</Link>.
               </p>
 
               <button type="submit" className="btn btn-primary">Nachricht senden</button>
