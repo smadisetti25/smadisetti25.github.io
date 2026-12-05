@@ -275,3 +275,10 @@ code { background: #efe2c6; padding: .1rem .4rem; font-size: 1.05rem; }
 }
 .about-intro { max-width: none; }
 .research .about-h2 { margin-top: 0; }
+
+/* Lizenzseite */
+.summary { max-width: 52rem; margin: 1.5rem 0; border-color: var(--purple); }
+.summary h2 { font-family: var(--font-body); font-weight: 700; font-size: 1.25rem; letter-spacing: 0; margin: 0 0 .5rem; }
+.summary ul, .legal-doc ul, .legal-doc ol { margin: .5rem 0; padding-left: 1.4rem; }
+.summary li, .legal-doc li { margin-bottom: .4rem; }
+.legal-doc p, .legal-doc li { max-width: 75ch; }

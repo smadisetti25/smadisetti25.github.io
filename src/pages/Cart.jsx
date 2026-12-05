@@ -14,6 +14,7 @@ export default function Cart() {
   const [order, setOrder] = useState(null)
   const [email, setEmail] = useState('')
   const [agb, setAgb] = useState(false)
+  const [instant, setInstant] = useState(false)
   const [error, setError] = useState('')
   const id = useId()
 
@@ -25,6 +26,7 @@ export default function Cart() {
     e.preventDefault()
     if (!/^\S+@\S+\.\S+$/.test(email)) return setError('Bitte gib eine gültige E-Mail-Adresse ein, z. B. name@beispiel.at.')
     if (!agb) return setError('Bitte bestätige die Lizenzbedingungen und die Datenschutzerklärung.')
+    if (!instant) return setError('Bitte stimme der sofortigen Lieferung des Keys zu.')
     setError('')
     setOrder({ keys: Array.from({ length: qty }, fakeKey), email })
     clear()
@@ -36,6 +38,10 @@ export default function Cart() {
         <h1 className="pixel-font">Danke für deinen Kauf!</h1>
         <div className="card" role="status">
           <p>Dies ist eine <strong>simulierte Bestellung</strong>. Es wurde nichts bezahlt und keine E-Mail versendet.</p>
+          <p>
+            In einem echten Shop bekämst du jetzt eine Bestätigung per E-Mail, inklusive deiner Zustimmung zur sofortigen
+            Lieferung und dem Hinweis, dass dein Rücktrittsrecht damit erloschen ist.
+          </p>
           <p>Deine Demo-Keys:</p>
           <ul>{order.keys.map((k) => <li key={k}><code>{k}</code></li>)}</ul>
           <Link to="/" className="btn btn-secondary">Zur Startseite</Link>
@@ -83,6 +89,13 @@ export default function Cart() {
               <label htmlFor={`${id}-agb`}>
                 Ich akzeptiere die <Link to="/lizenz">Lizenzbedingungen</Link> und habe die{' '}
                 <Link to="/datenschutz">Datenschutzerklärung</Link> gelesen.
+              </label>
+            </div>
+            <div className="check">
+              <input id={`${id}-instant`} type="checkbox" checked={instant} onChange={(e) => setInstant(e.target.checked)} />
+              <label htmlFor={`${id}-instant`}>
+                Ich möchte den Download-Key sofort erhalten. Mir ist bewusst, dass ich dadurch mein 14-tägiges
+                Rücktrittsrecht verliere (<Link to="/lizenz">mehr dazu</Link>).
               </label>
             </div>
             <p id={`${id}-err`} className="error" role="alert">{error}</p>
