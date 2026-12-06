@@ -10,11 +10,7 @@ import About from './pages/About.jsx'
 import License from './pages/License.jsx'
 import Accessibility from './pages/Accessibility.jsx'
 import Privacy from './pages/Privacy.jsx'
-
-// Platzhalter – diese Seiten bauen wir in den nächsten Schritten
-const pages = [
-  { path: '/medien-lizenzen', title: 'Medien und Lizenzen' },
-]
+import Media from './pages/Media.jsx'
 
 export default function App() {
   return (
@@ -29,9 +25,7 @@ export default function App() {
         <Route path="/lizenz" element={<License />} />
         <Route path="/barrierefreiheit" element={<Accessibility />} />
         <Route path="/datenschutz" element={<Privacy />} />
-        {pages.map((p) => (
-          <Route key={p.path} path={p.path} element={<Page title={p.title} />} />
-        ))}
+        <Route path="/medien-lizenzen" element={<Media />} />
         <Route path="*" element={<Page title="Seite nicht gefunden" />} />
       </Route>
     </Routes>
