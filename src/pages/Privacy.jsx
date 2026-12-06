@@ -87,22 +87,41 @@ export default function Privacy() {
                 <td>bis du deine Browserdaten löschst</td>
               </tr>
               <tr>
-                <th scope="row">Cookie-Hinweis</th>
-                <td>damit der Hinweis nicht bei jedem Besuch neu erscheint (notwendig)</td>
+                <th scope="row">Deine Cookie-Auswahl</th>
+                <td>damit ich dich nicht bei jedem Besuch neu fragen muss (notwendig)</td>
                 <td>bis du deine Browserdaten löschst</td>
+              </tr>
+              <tr>
+                <th scope="row">Statistik</th>
+                <td>zählt, welche Seiten besucht werden (nur mit deiner Zustimmung, siehe Punkt 4)</td>
+                <td>12 Monate</td>
               </tr>
             </tbody>
           </table>
           <p>
-            Diese Einträge brauche ich, damit die Website so funktioniert, wie du es erwartest. Rechtlich brauche
-            ich dafür keine Einwilligung, trotzdem weise ich dich beim ersten Besuch mit einem Banner darauf hin.
-            Die Einträge bleiben nur in deinem Browser und werden nicht an mich oder andere geschickt. Du kannst
-            sie jederzeit löschen, indem du deine Browserdaten für diese Seite löschst.
+            Die notwendigen Einträge brauche ich, damit die Website so funktioniert, wie du es erwartest. Dafür
+            brauche ich keine Einwilligung. Die Statistik läuft nur, wenn du im Cookie-Banner auf "Statistik
+            erlauben" klickst.
           </p>
         </section>
 
         <section className="legal-section" aria-labelledby="d4">
-          <h2 id="d4">4. Wenn du mir schreibst (Kontaktformular und E-Mail)</h2>
+          <h2 id="d4">4. Meine Statistik</h2>
+          <p>
+            Wenn du zustimmst, zähle ich mit einer ganz einfachen eigenen Statistik, welche Seiten wann aufgerufen
+            werden. So sehe ich zum Beispiel, ob sich jemand den Trailer anschaut. Ich speichere dabei keine
+            IP-Adresse und keinen Namen und kann nicht erkennen, wer du bist. Die Daten gehen an keine andere Firma.
+          </p>
+          <ul>
+            <li><strong>Rechtsgrundlage:</strong> deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 165 Abs. 3 TKG 2021).</li>
+            <li><strong>Widerruf:</strong> jederzeit über "Cookie-Einstellungen" unten auf jeder Seite.</li>
+            <li><strong>Speicherdauer:</strong> Ich lösche die Statistikdaten nach 12 Monaten.</li>
+          </ul>
+          <p className="consent-note">Hinweis: Die Statistik ist für diese Lehrveranstaltung nur simuliert. Es werden keine Daten gesendet.</p>
+        </section>
+
+        <section className="legal-section" aria-labelledby="d5">
+          <h2 id="d5">5. Wenn du mir schreibst (Kontaktformular und E-Mail)</h2>
           <p>
             Wenn du mir über das <Link to="/kontakt">Kontaktformular</Link> oder per E-Mail schreibst, verarbeite ich
             deinen Namen, deine E-Mail-Adresse, das Thema, deine Nachricht und, falls du sie angibst, deine
@@ -115,8 +134,8 @@ export default function Privacy() {
           <p className="consent-note">Hinweis: Das Kontaktformular ist für diese Lehrveranstaltung nur simuliert. Es wird nichts verschickt oder gespeichert.</p>
         </section>
 
-        <section className="legal-section" aria-labelledby="d5">
-          <h2 id="d5">5. Wenn du bei mir einkaufst</h2>
+        <section className="legal-section" aria-labelledby="d6">
+          <h2 id="d6">6. Wenn du bei mir einkaufst</h2>
           <p>
             Für eine Bestellung brauche ich deine <strong>E-Mail-Adresse</strong>, damit ich dir deinen Download-Key
             und die Bestätigung schicken kann. Außerdem speichere ich, was du gekauft hast, wann, zu welchem Preis
@@ -130,8 +149,8 @@ export default function Privacy() {
           <p className="consent-note">Hinweis: Der Kauf ist für diese Lehrveranstaltung nur simuliert. Es wird nichts bezahlt, verschickt oder gespeichert.</p>
         </section>
 
-        <section className="legal-section" aria-labelledby="d6">
-          <h2 id="d6">6. Deine Rechte</h2>
+        <section className="legal-section" aria-labelledby="d7">
+          <h2 id="d7">7. Deine Rechte</h2>
           <p>Du hast jederzeit das Recht auf:</p>
           <ul>
             <li><strong>Auskunft:</strong> welche Daten ich über dich gespeichert habe (Art. 15 DSGVO)</li>
@@ -140,6 +159,7 @@ export default function Privacy() {
             <li><strong>Einschränkung</strong> der Verarbeitung (Art. 18 DSGVO)</li>
             <li><strong>Datenübertragbarkeit:</strong> deine Daten in einem gängigen Format zu bekommen (Art. 20 DSGVO)</li>
             <li><strong>Widerspruch</strong> gegen Verarbeitungen, die auf meinem berechtigten Interesse beruhen (Art. 21 DSGVO)</li>
+            <li><strong>Widerruf</strong> deiner Einwilligung, zum Beispiel für die Statistik (Art. 7 Abs. 3 DSGVO)</li>
           </ul>
           <p>
             Schreib mir dafür einfach an <a href="mailto:kontakt@madisettistudio.at">kontakt@madisettistudio.at</a>.
@@ -153,12 +173,12 @@ export default function Privacy() {
           </p>
         </section>
 
-        <section className="legal-section" aria-labelledby="d7">
-          <h2 id="d7">7. Was ich nicht mache</h2>
+        <section className="legal-section" aria-labelledby="d8">
+          <h2 id="d8">8. Was ich nicht mache</h2>
           <ul>
             <li>Ich verkaufe oder vermiete deine Daten nicht.</li>
             <li>Ich erstelle keine Profile über dich und treffe keine automatischen Entscheidungen über dich (Art. 22 DSGVO).</li>
-            <li>Ich verwende keine Statistik- oder Analyse-Tools (wie Google Analytics), keine Werbe-Tracker und keine Social-Media-Plugins.</li>
+            <li>Ich verwende keine fremden Analyse-Tools wie Google Analytics, keine Werbe-Tracker und keine Social-Media-Plugins.</li>
           </ul>
         </section>
       </div>

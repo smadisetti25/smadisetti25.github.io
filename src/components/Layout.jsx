@@ -3,7 +3,7 @@ import { useEffect, useRef } from 'react'
 import { useCart } from '../cart/CartContext.jsx'
 import logo from '../assets/img/logo-willow.webp'
 import MusicControl from './MusicControl.jsx'
-import { ConsentBanner, ConsentSettingsButton } from '../consent/Consent.jsx'
+import { ConsentBanner, ConsentSettingsButton, StatistikSimulation } from '../consent/Consent.jsx'
 
 export default function Layout() {
   const { count } = useCart()
@@ -43,6 +43,7 @@ export default function Layout() {
         <MusicControl />
       </header>
 
+      <StatistikSimulation />
       <div className="container"><ConsentBanner /></div>
 
       <main id="main" ref={mainRef} tabIndex="-1">
