@@ -62,7 +62,7 @@ export default function Accessibility() {
           <h2 id="a5">Wie ich das geprüft habe</h2>
           <p>Diese Erklärung habe ich am <strong>5. Dezember 2026</strong> erstellt. Geprüft habe ich die Website selbst, und zwar so:</p>
           <ul>
-            <li>automatische Tests mit <strong>axe DevTools</strong> und <strong>WAVE</strong> auf allen Seiten</li>
+            <li>automatische Tests mit <strong>axe DevTools</strong> auf allen Seiten und mit <strong>WAVE</strong> auf der Startseite (AIM-Score 9,9 von 10)</li>
             <li>Bedienung nur mit der Tastatur, inklusive einer kompletten (simulierten) Bestellung</li>
             <li>Vergrößerung auf 200 % und Ansicht auf dem Handy</li>
           </ul>

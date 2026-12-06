@@ -11,7 +11,7 @@ export const product = {
   vatRate: 0.2,
   platform: 'Windows 10/11 (64-Bit)',
   delivery: 'Digitaler Download-Key per E-Mail',
-  pegi: 'PEGI 3 – für alle Altersgruppen',
+  pegi: 'PEGI 3, für alle Altersgruppen',
   hero: {
     src: heroNacht,
     alt: 'Pixel-Art-Szene bei Nacht: Die schwarze Katze Willow mit lila Zauberhut sitzt auf einem Holzzaun, neben ihr Zauberbücher und ein Trank, im Hintergrund ein See, ein Wasserfall und ein Schloss unter der Mondsichel.',

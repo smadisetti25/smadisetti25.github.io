@@ -12,7 +12,7 @@ const MIT = 'https://opensource.org/license/mit'
 const images = [
   { src: product.hero.src, name: 'Titelbild "Willow bei Nacht"', where: 'Startseite (großes Bild oben)' },
   ...product.screenshots.map((s) => ({ src: s.src, name: `Screenshot "${s.title}"`, where: 'Startseite (Galerie)' })),
-  { src: logo, name: 'Logo (Willow mit Zauberhut)', where: 'Kopfzeile, Über mich, Bewegungsmarke; verkleinert auch als Favicon im Browser-Tab' },
+  { src: logo, name: 'Logo (Willow mit Zauberhut)', where: 'Kopfzeile, Über uns, Bewegungsmarke; verkleinert auch als Favicon im Browser-Tab' },
 ]
 
 export default function Media() {
@@ -28,7 +28,7 @@ export default function Media() {
 
       <div className="card legal-doc">
         <section className="legal-section" aria-labelledby="m0">
-          <h2 id="m0">Ehrlich vorweg: KI-Inhalte und Urheberrecht</h2>
+          <h2 id="m0">KI-Inhalte und Urheberrecht</h2>
           <p>
             Viele Medien auf meiner Website habe ich mit KI-Tools erstellt. Ich habe dafür eigene Beschreibungen
             (Prompts) geschrieben, die Ergebnisse ausgewählt, zugeschnitten und zusammengestellt.
@@ -38,7 +38,7 @@ export default function Media() {
             geschützt (§ 1 UrhG), und die muss von einem Menschen kommen. Reine KI-Ergebnisse sind deshalb
             wahrscheinlich <strong>nicht urheberrechtlich geschützt</strong>. Das heißt für mich: Ich darf sie
             verwenden, aber ich kann nicht unbedingt verbieten, dass jemand anderer sie auch verwendet. Geschützt
-            sind aber trotzdem meine Marken (siehe <Link to="/about">Über mich</Link>) und alles, was ich selbst
+            sind aber trotzdem meine Marken (siehe <Link to="/about">Über uns</Link>) und alles, was ich selbst
             geschrieben habe, also die Texte und der Code.
           </p>
           <p>
@@ -178,7 +178,7 @@ export default function Media() {
         <section className="legal-section" aria-labelledby="m5">
           <h2 id="m5">5. Selbst gemacht</h2>
           <ul>
-            <li><strong>Bewegungsmarke:</strong> Die Animation auf der Seite <Link to="/about">Über mich</Link> habe ich mit eigenem Code (CSS) gebaut. Es ist kein Video, sondern wird direkt im Browser gezeichnet.</li>
+            <li><strong>Bewegungsmarke:</strong> Die Animation auf der Seite <Link to="/about">Über uns</Link> habe ich mit eigenem Code (CSS) gebaut. Es ist kein Video, sondern wird direkt im Browser gezeichnet.</li>
             <li><strong>Texte:</strong> Alle Texte auf der Website, auch die Bildbeschreibungen und die Audiodeskription, habe ich selbst geschrieben.</li>
             <li><strong>Design und Code:</strong> Farben, Layout und der Code der Website stammen von mir.</li>
           </ul>

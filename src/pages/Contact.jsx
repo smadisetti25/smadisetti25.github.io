@@ -170,7 +170,7 @@ export default function Contact() {
       </div>
 
       <section className="faq" aria-labelledby="faq-title">
-        <h2 id="faq-title" className="pixel-font">Häufige Fragen – FAQ</h2>
+        <h2 id="faq-title" className="pixel-font">Häufige Fragen (FAQ)</h2>
         {faqs.map((f) => (
           <details key={f.q} className="card faq-item">
             <summary>{f.q}</summary>

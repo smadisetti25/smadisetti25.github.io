@@ -8,9 +8,9 @@ export default function Privacy() {
     <section className="container section legal">
       <h1 className="pixel-font">Datenschutz</h1>
       <p className="lead">
-        Mir ist wichtig, dass du weißt, was mit deinen Daten passiert, wenn du meine Website besuchst oder bei mir
-        einkaufst. Ich sammle so wenig Daten wie möglich und verwende sie nur für das, wofür du sie mir gibst. Hier
-        erkläre ich alles nach der Datenschutz-Grundverordnung (DSGVO) und dem österreichischen Datenschutzgesetz
+        Hier steht, was mit deinen Daten passiert, wenn du meine Website besuchst oder bei mir einkaufst. Ich
+        sammle so wenig Daten wie möglich und verwende sie nur für das, wofür du sie mir gibst. Alles
+        hier richtet sich nach der Datenschutz-Grundverordnung (DSGVO) und dem österreichischen Datenschutzgesetz
         (DSG).
       </p>
 

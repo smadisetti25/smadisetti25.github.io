@@ -78,7 +78,7 @@ export default function License() {
             deines Let's Plays. Es darf aber nicht so aussehen, als wäre dein Inhalt ein offizielles Produkt von mir.
           </p>
           <p>
-            <strong>Ehrlicher Hinweis zu KI-Inhalten:</strong> Einige Bilder habe ich mit ChatGPT (OpenAI) erstellt,
+            <strong>Hinweis zu KI-Inhalten:</strong> Einige Bilder habe ich mit ChatGPT (OpenAI) erstellt,
             den Trailer und die Hintergrundmusik mit Higgsfield. Laut den Nutzungsbedingungen beider Anbieter darf ich
             diese Inhalte kommerziell verwenden. Weil sie mit KI erstellt wurden, sind sie urheberrechtlich
             wahrscheinlich nur eingeschränkt geschützt. Die Regeln auf dieser Seite gelten trotzdem, weil du ihnen
