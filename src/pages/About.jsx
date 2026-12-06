@@ -121,8 +121,8 @@ export default function About() {
               <div>
                 <dt>Nizza-Klassen</dt>
                 <dd>
-                  Klasse 9 (herunterladbare Computerspiele)<br />
-                  Klasse 41 (Unterhaltung, Bereitstellung von Online-Spielen)
+                  <strong>Klasse 9:</strong> Herunterladbare Computerspielsoftware<br />
+                  <strong>Klasse 41:</strong> Unterhaltung; Bereitstellung von Online-Computerspielen (nicht herunterladbar)
                 </dd>
               </div>
             </dl>
@@ -163,7 +163,10 @@ export default function About() {
               </div>
               <div>
                 <dt>Nizza-Klassen</dt>
-                <dd>Klasse 9 und Klasse 41</dd>
+                <dd>
+                  <strong>Klasse 9:</strong> Herunterladbare Computerspielsoftware<br />
+                  <strong>Klasse 41:</strong> Unterhaltung; Bereitstellung von Online-Computerspielen (nicht herunterladbar)
+                </dd>
               </div>
             </dl>
           </div>
@@ -193,7 +196,10 @@ export default function About() {
               </div>
               <div>
                 <dt>Nizza-Klassen</dt>
-                <dd>Klasse 9 und Klasse 41</dd>
+                <dd>
+                  <strong>Klasse 9:</strong> Herunterladbare Computerspielsoftware<br />
+                  <strong>Klasse 41:</strong> Unterhaltung; Bereitstellung von Online-Computerspielen (nicht herunterladbar)
+                </dd>
               </div>
               <div>
                 <dt>Darstellung</dt>
