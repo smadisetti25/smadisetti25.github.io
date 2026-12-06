@@ -3,6 +3,7 @@ import { useEffect, useRef } from 'react'
 import { useCart } from '../cart/CartContext.jsx'
 import logo from '../assets/img/logo-willow.webp'
 import MusicControl from './MusicControl.jsx'
+import { ConsentBanner, ConsentSettingsButton } from '../consent/Consent.jsx'
 
 export default function Layout() {
   const { count } = useCart()
@@ -42,6 +43,8 @@ export default function Layout() {
         <MusicControl />
       </header>
 
+      <div className="container"><ConsentBanner /></div>
+
       <main id="main" ref={mainRef} tabIndex="-1">
         <Outlet />
       </main>
@@ -54,6 +57,7 @@ export default function Layout() {
             <li><NavLink to="/lizenz">Lizenz</NavLink></li>
             <li><NavLink to="/barrierefreiheit">Barrierefreiheit</NavLink></li>
             <li><NavLink to="/medien-lizenzen">Medien und Lizenzen</NavLink></li>
+            <li><ConsentSettingsButton /></li>
           </ul>
         </nav>
         <p>© 2026 MadisettiStudio · Fiktives Unternehmen im Rahmen einer Lehrveranstaltung der TU Wien. Alle Käufe sind simuliert.</p>

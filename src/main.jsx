@@ -8,13 +8,16 @@ import '@fontsource/nunito/700.css'
 import './index.css'
 import App from './App.jsx'
 import { CartProvider } from './cart/CartContext.jsx'
+import { ConsentProvider } from './consent/Consent.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <HashRouter>
-      <CartProvider>
-        <App />
-      </CartProvider>
+      <ConsentProvider>
+        <CartProvider>
+          <App />
+        </CartProvider>
+      </ConsentProvider>
     </HashRouter>
   </StrictMode>,
 )

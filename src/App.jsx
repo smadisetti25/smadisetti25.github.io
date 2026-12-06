@@ -9,10 +9,10 @@ import Impressum from './pages/Impressum.jsx'
 import About from './pages/About.jsx'
 import License from './pages/License.jsx'
 import Accessibility from './pages/Accessibility.jsx'
+import Privacy from './pages/Privacy.jsx'
 
 // Platzhalter – diese Seiten bauen wir in den nächsten Schritten
 const pages = [
-  { path: '/datenschutz', title: 'Datenschutzerklärung' },
   { path: '/medien-lizenzen', title: 'Medien und Lizenzen' },
 ]
 
@@ -28,6 +28,7 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/lizenz" element={<License />} />
         <Route path="/barrierefreiheit" element={<Accessibility />} />
+        <Route path="/datenschutz" element={<Privacy />} />
         {pages.map((p) => (
           <Route key={p.path} path={p.path} element={<Page title={p.title} />} />
         ))}

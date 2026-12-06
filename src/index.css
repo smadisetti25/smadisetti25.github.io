@@ -286,3 +286,14 @@ code { background: #efe2c6; padding: .1rem .4rem; font-size: 1.05rem; }
 .video-buttons .btn[aria-pressed="true"] { background: var(--gold); }
 .video-ad-note { margin: .5rem 0 0; min-height: 0; color: var(--text-soft); }
 .video-ad-note:empty { margin: 0; }
+
+/* Cookie-Banner (simuliert) */
+.consent { margin: 1.25rem 0 0; border-color: var(--purple); }
+.consent h2 { font-family: var(--font-body); font-weight: 700; font-size: 1.25rem; letter-spacing: 0; margin: 0 0 .5rem; }
+.consent p { max-width: 75ch; }
+.consent-buttons { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-top: .75rem; }
+.consent-note { color: var(--text-soft); font-style: italic; }
+.footer-link-btn { background: none; border: 0; padding: 0; font: inherit; font-weight: 700; color: var(--on-wood); cursor: pointer; }
+.footer-link-btn:hover { text-decoration: underline; text-decoration-thickness: 3px; }
+.legal-doc .footer-link-btn { color: var(--purple); text-decoration: underline; }
+.site-footer .footer-link-btn:focus-visible { outline-color: var(--gold); }
