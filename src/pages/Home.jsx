@@ -70,7 +70,7 @@ export default function Home() {
       <section className="container section">
         <div className="card cta">
           <h2 className="pixel-font">Bereit für das Abenteuer?</h2>
-          <p>Einmal kaufen, für immer spielen – keine Abos, keine In-Game-Käufe.</p>
+          <p>Du kaufst das Spiel einmal und kannst es dann für immer spielen. Es gibt keine Abos und keine In-Game-Käufe.</p>
           <button type="button" className="btn btn-primary" onClick={buy}>
             Für {formatPrice(product.price)} kaufen
           </button>

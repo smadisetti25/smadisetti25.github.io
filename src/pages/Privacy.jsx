@@ -14,16 +14,6 @@ export default function Privacy() {
         (DSG).
       </p>
 
-      <aside className="card summary" aria-labelledby="dse-summary">
-        <h2 id="dse-summary">Kurz zusammengefasst</h2>
-        <ul>
-          <li>Ich verkaufe deine Daten nicht und verwende sie nicht für Werbung.</li>
-          <li>Die Schriften liegen direkt auf meiner Website, es gibt keine Google Fonts, kein YouTube und keine Social-Media-Buttons.</li>
-          <li>Ich verwende keine Statistik-Tools und kein Tracking.</li>
-          <li>Du kannst jederzeit nachfragen, was ich über dich gespeichert habe, und es löschen lassen.</li>
-        </ul>
-      </aside>
-
       <div className="card legal-doc">
         <section className="legal-section" aria-labelledby="d1">
           <h2 id="d1">1. Wer ist für deine Daten verantwortlich?</h2>
@@ -47,7 +37,7 @@ export default function Privacy() {
               E-Mail: <a href="mailto:kontakt@madisettistudio.at">kontakt@madisettistudio.at</a><br />
               Telefon: <a href="tel:+4312345678">+43 1 234 56 78</a>
             </address>
-            <p>Schreib am besten „Datenschutz“ in den Betreff, dann sehe ich deine Nachricht sofort.</p>
+            <p>Schreib am besten "Datenschutz" in den Betreff, dann sehe ich deine Nachricht sofort.</p>
           </div>
         </section>
 

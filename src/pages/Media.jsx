@@ -10,8 +10,8 @@ const OFL = 'https://openfontlicense.org/'
 const MIT = 'https://opensource.org/license/mit'
 
 const images = [
-  { src: product.hero.src, name: 'Titelbild „Willow bei Nacht“', where: 'Startseite (großes Bild oben)' },
-  ...product.screenshots.map((s) => ({ src: s.src, name: `Screenshot „${s.title}“`, where: 'Startseite (Galerie)' })),
+  { src: product.hero.src, name: 'Titelbild "Willow bei Nacht"', where: 'Startseite (großes Bild oben)' },
+  ...product.screenshots.map((s) => ({ src: s.src, name: `Screenshot "${s.title}"`, where: 'Startseite (Galerie)' })),
   { src: logo, name: 'Logo (Willow mit Zauberhut)', where: 'Kopfzeile, Über mich, Bewegungsmarke; verkleinert auch als Favicon im Browser-Tab' },
 ]
 
@@ -25,17 +25,6 @@ export default function Media() {
         Auf dieser Seite liste ich alle Bilder, Videos, Töne, Schriften und Programmteile auf, die auf meiner
         Website vorkommen. Bei jedem steht, woher es kommt und warum ich es verwenden darf.
       </p>
-
-      <aside className="card summary" aria-labelledby="ml-summary">
-        <h2 id="ml-summary">Kurz zusammengefasst</h2>
-        <ul>
-          <li>Die Bilder habe ich mit ChatGPT (OpenAI) erstellt, Trailer und Musik mit Higgsfield.</li>
-          <li>Die Sprecherstimme im Trailer mit Audiodeskription kommt von einer freien Stimme (CC0).</li>
-          <li>Die Schriften stehen unter der SIL Open Font License, die Programmbibliotheken unter der MIT-Lizenz.</li>
-          <li>Die Bewegungsmarke und den Code der Website habe ich selbst geschrieben.</li>
-          <li>Ich verwende keine fremden Fotos, keine Stockbilder und keine Musik von anderen Künstlerinnen oder Künstlern.</li>
-        </ul>
-      </aside>
 
       <div className="card legal-doc">
         <section className="legal-section" aria-labelledby="m0">
@@ -96,7 +85,7 @@ export default function Media() {
               <tbody>
                 <tr>
                   <td><img src={poster} alt="" className="media-thumb" loading="lazy" /></td>
-                  <th scope="row">Gameplay-Trailer „Willow’s große Angelmission“ (15 Sekunden)</th>
+                  <th scope="row">Gameplay-Trailer "Willow's große Angelmission" (15 Sekunden)</th>
                   <td>
                     Mit <strong>Higgsfield</strong> nach meinen eigenen Beschreibungen erstellt. Das Vorschaubild
                     ist ein Standbild aus dem Trailer. Laut den{' '}
@@ -137,7 +126,7 @@ export default function Media() {
                   <th scope="row">Sprecherstimme der Audiodeskription</th>
                   <td>
                     Erzeugt mit der Sprachausgabe-Software <strong>Piper</strong> und der deutschen Stimme{' '}
-                    <strong>„Thorsten“</strong> von Thorsten Müller (Thorsten-Voice-Projekt).
+                    <strong>"Thorsten"</strong> von Thorsten Müller (Thorsten-Voice-Projekt).
                   </td>
                   <td>
                     Stimme und Sprachdaten: <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.de" rel="noopener noreferrer">CC0 1.0</a>{' '}
@@ -217,9 +206,9 @@ export default function Media() {
         <section className="legal-section" aria-labelledby="m7">
           <h2 id="m7">7. Darfst du meine Medien verwenden?</h2>
           <p>
-            Wenn du über mein Spiel berichten willst, zum Beispiel in einem Let’s Play, einer Rezension oder einem
+            Wenn du über mein Spiel berichten willst, zum Beispiel in einem Let's Play, einer Rezension oder einem
             Social-Media-Post, darfst du die Bilder und den Trailer gerne dafür verwenden. Bitte nenn dabei
-            „MadisettiStudio“. Für alles andere, vor allem für das Logo, schreib mir vorher kurz. Was beim Spiel
+            "MadisettiStudio". Für alles andere, vor allem für das Logo, schreib mir vorher kurz. Was beim Spiel
             selbst erlaubt ist, steht in meinen <Link to="/lizenz">Lizenzbedingungen</Link>.
           </p>
           <p>

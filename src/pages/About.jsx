@@ -9,42 +9,42 @@ import { formatPrice, product } from '../data/product.js'
 // Nizza-Klasse 9 oder 41, Status eingetragen oder angemeldet.
 const research = [
   {
-    what: 'Wortwahl: „HappyPaws“ (mein erster Name)',
+    what: 'Wortwahl: "HappyPaws" (mein erster Name)',
     result: (
       <>
-        Weltweit gibt es über 200 Marken mit „Happy Paws“, u. a. in den USA für Software. In Österreich und der EU
+        Weltweit gibt es über 200 Marken mit "Happy Paws", u. a. in den USA für Software. In Österreich und der EU
         ist für Spiele zwar nichts eingetragen, aber der Name ist so verbreitet, dass er kaum unterscheidbar wäre.
         <strong> Deshalb habe ich ihn verworfen.</strong>
       </>
     ),
   },
   {
-    what: 'Wortwahl: „Pawsome“ (mein zweiter Titel)',
+    what: 'Wortwahl: "Pawsome" (mein zweiter Titel)',
     result: (
       <>
-        Treffer: Die EU-Marke <strong>„PAWSOME“ von Spin Master Ltd.</strong> ist ausdrücklich für herunterladbare
+        Treffer: Die EU-Marke <strong>"PAWSOME" von Spin Master Ltd.</strong> ist ausdrücklich für herunterladbare
         Computerspiel-Software (Klasse 9) eingetragen. Gleiches Wort, gleiche Ware, also Verwechslungsgefahr.
         <strong> Deshalb habe ich den Titel geändert.</strong>
       </>
     ),
   },
   {
-    what: 'Wortwahl: „Willow“',
+    what: 'Wortwahl: "Willow"',
     result: (
       <>
         28 Treffer, die meisten aus ganz anderen Bereichen (Medizintechnik, Mode, Musik). Für Spiele gibt es
-        „WILLOW TREE“ und „LIFE IN WILLOWDALE FARM ADVENTURES“. Beide sehen und klingen als Ganzes anders als mein
-        Titel, und ich verwende „Willow“ nie allein, sondern nur als Namen meiner Figur im Titel.
+        "WILLOW TREE" und "LIFE IN WILLOWDALE FARM ADVENTURES". Beide sehen und klingen als Ganzes anders als mein
+        Titel, und ich verwende "Willow" nie allein, sondern nur als Namen meiner Figur im Titel.
       </>
     ),
   },
   {
-    what: 'Wortwahl: „Wondrous“ und der ganze Titel',
+    what: 'Wortwahl: "Wondrous" und der ganze Titel',
     result: (
       <>
-        „Wondrous“ ergibt 2 Treffer: eine Marke für Coaching und „THE WONDROUS ROAD AHEAD“ für Spiele. Dort ist
-        „wondrous“ aber nur ein allgemeines Adjektiv in einem ganz anderen Titel. Für „wondrous adventure“ und für
-        „Madisetti“ gibt es <strong>0 Treffer</strong>.
+        "Wondrous" ergibt 2 Treffer: eine Marke für Coaching und "THE WONDROUS ROAD AHEAD" für Spiele. Dort ist
+        "wondrous" aber nur ein allgemeines Adjektiv in einem ganz anderen Titel. Für "wondrous adventure" und für
+        "Madisetti" gibt es <strong>0 Treffer</strong>.
       </>
     ),
   },
@@ -104,7 +104,7 @@ export default function About() {
             <span>Willow's Wondrous Adventure</span>
           </div>
           <div>
-            <h3 id="word-title">1. Wortmarke: „Willow's Wondrous Adventure“</h3>
+            <h3 id="word-title">1. Wortmarke: "Willow's Wondrous Adventure"</h3>
             <dl className="facts brand-facts">
               <div>
                 <dt>Was sie zeigt</dt>
@@ -113,8 +113,8 @@ export default function About() {
               <div>
                 <dt>Bedeutung</dt>
                 <dd>
-                  „Willow“ ist der Name meiner Heldin. Auf Englisch heißt das „Weide“, ein Baum, der gut zu einer
-                  Spielwelt voller Wälder passt. „Wondrous“ bedeutet „wundersam“ und steht für die Magie und die
+                  "Willow" ist der Name meiner Heldin. Auf Englisch heißt das "Weide", ein Baum, der gut zu einer
+                  Spielwelt voller Wälder passt. "Wondrous" bedeutet "wundersam" und steht für die Magie und die
                   Überraschungen, die man im Spiel entdeckt.
                 </dd>
               </div>
@@ -184,7 +184,7 @@ export default function About() {
                 <dd>
                   Sterne und Nachthimmel stehen für die Magie in meinen Spielen, der Sprung für Willows verspielten
                   Charakter, und die Funken aus dem Hut sind ihr Markenzeichen. Die Bewegung läuft absichtlich in
-                  kleinen „pixeligen“ Schritten, passend zu meinem Pixel-Art-Stil.
+                  kleinen "pixeligen" Schritten, passend zu meinem Pixel-Art-Stil.
                 </dd>
               </div>
               <div>

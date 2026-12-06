@@ -72,7 +72,7 @@ export default function License() {
             allem der Programmcode, die Spielwelt, die Geschichte und die Figur Willow.
           </p>
           <p>
-            Auch meine Marken bleiben bei mir: die Wortmarke „{product.title}“, die Bildmarke (Willow mit
+            Auch meine Marken bleiben bei mir: die Wortmarke "{product.title}", die Bildmarke (Willow mit
             Zauberhut) und die Bewegungsmarke. Mehr dazu findest du auf der Seite <Link to="/about">Über uns</Link>.
             Du darfst den Namen des Spiels natürlich verwenden, um über das Spiel zu sprechen, zum Beispiel im Titel
             deines Let's Plays. Es darf aber nicht so aussehen, als wäre dein Inhalt ein offizielles Produkt von mir.

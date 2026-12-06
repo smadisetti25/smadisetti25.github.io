@@ -5,8 +5,8 @@ import logo from '../assets/img/logo-willow.webp'
 // 1. Sterne funkeln am Nachthimmel auf
 // 2. Willow springt pixelig ins Bild und federt nach
 // 3. Aus dem Zauberhut sprühen goldene Funken
-// 4. Der Schriftzug „MadisettiStudio“ erscheint Buchstabe für Buchstabe
-// Bei „Bewegung reduzieren“ wird sofort das fertige Schlussbild gezeigt.
+// 4. Der Schriftzug "MadisettiStudio" erscheint Buchstabe für Buchstabe
+// Bei "Bewegung reduzieren" wird sofort das fertige Schlussbild gezeigt.
 
 const stars = [
   { x: 12, y: 14, d: 0 }, { x: 84, y: 10, d: 0.15 }, { x: 90, y: 46, d: 0.3 },
@@ -54,7 +54,7 @@ export default function BrandMotion() {
           Animation nochmal abspielen
         </button>
         <span className="bm-rm-note">
-          Die Animation ist ausgeschaltet, weil auf deinem Gerät „Bewegung reduzieren“ aktiv ist. Du siehst das Schlussbild.
+          Die Animation ist ausgeschaltet, weil auf deinem Gerät "Bewegung reduzieren" aktiv ist. Du siehst das Schlussbild.
         </span>
       </figcaption>
     </figure>

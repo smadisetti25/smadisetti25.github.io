@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: 'Mein Key funktioniert nicht, was jetzt?',
-    a: <>Prüf zuerst, ob du ihn vollständig kopiert hast, ohne Leerzeichen am Anfang oder Ende. Wenn es dann immer noch nicht klappt, wähle im Formular „Mein Key funktioniert nicht“ und schick mir die Fehlermeldung mit.</>,
+    a: <>Prüf zuerst, ob du ihn vollständig kopiert hast, ohne Leerzeichen am Anfang oder Ende. Wenn es dann immer noch nicht klappt, wähle im Formular "Mein Key funktioniert nicht" und schick mir die Fehlermeldung mit.</>,
   },
   {
     q: 'Auf welchen Geräten läuft das Spiel?',
@@ -121,7 +121,7 @@ export default function Contact() {
             </div>
           ) : (
             <form ref={formRef} onSubmit={submit} noValidate>
-              <p className="hint">Felder mit „(Pflichtfeld)“ müssen ausgefüllt werden.</p>
+              <p className="hint">Felder mit "(Pflichtfeld)" müssen ausgefüllt werden.</p>
 
               <label htmlFor="name">Dein Name <span className="req">(Pflichtfeld)</span></label>
               <input id="name" name="name" type="text" autoComplete="name" required

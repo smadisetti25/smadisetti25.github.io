@@ -40,11 +40,11 @@ export default function Accessibility() {
           <ul>
             <li><strong>Gut lesbare Farben:</strong> Alle Texte haben einen Kontrast von mindestens 4,5:1 zum Hintergrund.</li>
             <li><strong>Lesbare Schrift:</strong> Die Pixelschrift verwende ich nur für Überschriften und Buttons, längere Texte stehen in einer gut lesbaren Schrift.</li>
-            <li><strong>Bedienung mit der Tastatur:</strong> Alles funktioniert auch ohne Maus. Mit „Zum Inhalt springen“ kommst du direkt zum Inhalt, und ein Rahmen zeigt dir immer, wo du gerade bist.</li>
+            <li><strong>Bedienung mit der Tastatur:</strong> Alles funktioniert auch ohne Maus. Mit "Zum Inhalt springen" kommst du direkt zum Inhalt, und ein Rahmen zeigt dir immer, wo du gerade bist.</li>
             <li><strong>Bilder:</strong> Alle Bilder haben eine Beschreibung (Alternativtext) für Screenreader.</li>
             <li><strong>Video:</strong> Der Trailer startet nie von selbst. Es gibt eine Version mit <strong>Audiodeskription</strong>, in der eine Stimme beschreibt, was im Bild passiert, und zusätzlich eine ausführliche Textbeschreibung.</li>
             <li><strong>Musik:</strong> Die Hintergrundmusik ist leise und lässt sich oben rechts auf jeder Seite lauter, leiser oder ganz ausschalten.</li>
-            <li><strong>Animationen:</strong> Sie dauern höchstens drei Sekunden. Wer am Gerät „Bewegung reduzieren“ eingestellt hat, sieht sie gar nicht.</li>
+            <li><strong>Animationen:</strong> Sie dauern höchstens drei Sekunden. Wer am Gerät "Bewegung reduzieren" eingestellt hat, sieht sie gar nicht.</li>
             <li><strong>Formulare:</strong> Alle Felder sind beschriftet. Fehlermeldungen sagen dir genau, was nicht passt, und werden auch vom Screenreader vorgelesen.</li>
             <li><strong>Handy und Zoom:</strong> Die Website funktioniert auf kleinen Bildschirmen und bei 200 % Vergrößerung.</li>
             <li><strong>Gleicher Aufbau überall:</strong> Menü, Kontakt-Link und Fußzeile sind auf jeder Seite an derselben Stelle.</li>
