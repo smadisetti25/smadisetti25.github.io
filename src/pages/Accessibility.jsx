@@ -72,7 +72,7 @@ export default function Accessibility() {
           <h2 id="a6">Barriere gefunden? Schreib mir!</h2>
           <p>Wenn du auf meiner Website auf ein Problem stößt oder etwas nicht nutzen kannst, melde dich bitte:</p>
           <ul>
-            <li>per E-Mail an <a href="mailto:kontakt@madisettistudio.example">kontakt@madisettistudio.example</a></li>
+            <li>per E-Mail an <a href="mailto:kontakt@madisettistudio.at">kontakt@madisettistudio.at</a></li>
             <li>oder über das <Link to="/kontakt">Kontaktformular</Link></li>
           </ul>
           <p>Ich versuche, innerhalb von 2 Werktagen zu antworten und das Problem so schnell wie möglich zu beheben.</p>

@@ -40,7 +40,7 @@ export default function Impressum() {
         <section className="legal-section" aria-labelledby="contact-title">
           <h2 id="contact-title">Kontakt</h2>
           <dl className="facts">
-            <div><dt>E-Mail</dt><dd><a href="mailto:kontakt@madisettistudio.example">kontakt@madisettistudio.example</a></dd></div>
+            <div><dt>E-Mail</dt><dd><a href="mailto:kontakt@madisettistudio.at">kontakt@madisettistudio.at</a></dd></div>
             <div><dt>Telefon</dt><dd><a href="tel:+4312345678">+43 1 234 56 78</a></dd></div>
           </dl>
           <p>

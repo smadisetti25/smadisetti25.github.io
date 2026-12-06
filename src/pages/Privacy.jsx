@@ -32,13 +32,23 @@ export default function Privacy() {
             Samantha Madisetti<br />
             Wienerstraße 123<br />
             1010 Wien, Österreich<br />
-            E-Mail: <a href="mailto:kontakt@madisettistudio.example">kontakt@madisettistudio.example</a>
+            E-Mail: <a href="mailto:kontakt@madisettistudio.at">kontakt@madisettistudio.at</a>
           </address>
-          <p>
-            Bei allen Fragen zum Datenschutz bin ich selbst deine Ansprechperson. Einen eigenen
-            Datenschutzbeauftragten muss ich als Ein-Personen-Studio nicht bestellen (Art. 37 DSGVO), weil ich keine
-            Daten in großem Umfang verarbeite.
-          </p>
+          <div className="dsb-box" role="group" aria-labelledby="dsb-title">
+            <h3 id="dsb-title">Kontakt für Datenschutzfragen</h3>
+            <p>
+              Einen eigenen Datenschutzbeauftragten muss ich als Ein-Personen-Studio nicht bestellen (Art. 37 DSGVO),
+              weil ich keine Daten in großem Umfang verarbeite. Bei allen Fragen zum Datenschutz bin ich deshalb
+              selbst deine Ansprechperson:
+            </p>
+            <address>
+              Samantha Madisetti<br />
+              Wienerstraße 123, 1010 Wien<br />
+              E-Mail: <a href="mailto:kontakt@madisettistudio.at">kontakt@madisettistudio.at</a><br />
+              Telefon: <a href="tel:+4312345678">+43 1 234 56 78</a>
+            </address>
+            <p>Schreib am besten „Datenschutz“ in den Betreff, dann sehe ich deine Nachricht sofort.</p>
+          </div>
         </section>
 
         <section className="legal-section" aria-labelledby="d2">
@@ -142,7 +152,7 @@ export default function Privacy() {
             <li><strong>Widerspruch</strong> gegen Verarbeitungen, die auf meinem berechtigten Interesse beruhen (Art. 21 DSGVO)</li>
           </ul>
           <p>
-            Schreib mir dafür einfach an <a href="mailto:kontakt@madisettistudio.example">kontakt@madisettistudio.example</a>.
+            Schreib mir dafür einfach an <a href="mailto:kontakt@madisettistudio.at">kontakt@madisettistudio.at</a>.
             Ich antworte spätestens innerhalb eines Monats.
           </p>
           <p>

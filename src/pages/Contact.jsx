@@ -98,7 +98,7 @@ export default function Contact() {
             1010 Wien, Österreich
           </address>
           <dl className="facts">
-            <div><dt>E-Mail</dt><dd><a href="mailto:kontakt@madisettistudio.example">kontakt@madisettistudio.example</a></dd></div>
+            <div><dt>E-Mail</dt><dd><a href="mailto:kontakt@madisettistudio.at">kontakt@madisettistudio.at</a></dd></div>
             <div><dt>Telefon</dt><dd><a href="tel:+4312345678">+43 1 234 56 78</a></dd></div>
             <div><dt>Erreichbar</dt><dd>Mo–Fr, 10–16 Uhr</dd></div>
           </dl>
