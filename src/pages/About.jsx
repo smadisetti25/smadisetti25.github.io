@@ -79,6 +79,11 @@ export default function About() {
           Spiele brauchen für mich keine Abos, Lootboxen oder In-Game-Käufe. Deshalb gibt es meine Spiele zum{' '}
           <strong>einmaligen Preis</strong>: kaufen und für immer spielen.
         </p>
+        <p>
+          MadisettiStudio ist ein Einzelunternehmen mit Sitz in Wien, und ich bin die einzige Mitarbeiterin. Meine
+          Spiele sind für alle, die gern gemütlich und ohne Stress spielen, also für Kinder, Familien und Erwachsene,
+          die nach einem langen Tag abschalten wollen. Verkauft wird nur über meinen eigenen Webshop.
+        </p>
 
         <h2 className="about-h2">Mein erstes Spiel</h2>
         <p>
